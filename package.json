@@ -19,16 +19,16 @@
     "mock-data": "node --env-file-if-exists=.env scripts/mock-data.ts"
   },
   "dependencies": {
-    "@vercel/blob": "^2.8.2",
+    "@vercel/blob": "^2.9.0",
     "express": "^5.3.0",
-    "mongodb": "^7.8.0",
-    "openai": "^7.47.0",
-    "sharp": "^0.35.5"
+    "mongodb": "^7.9.1",
+    "openai": "^7.65.0",
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.4",
+    "@biomejs/biome": "2.6.9",
     "@types/express": "5.0.6",
-    "@types/node": "24.19.2",
+    "@types/node": "24.19.4",
     "typescript": "7.0.2"
   }
 }
